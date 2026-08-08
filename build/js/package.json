@@ -1,0 +1,23 @@
+{
+  "name": "KBJUU",
+  "version": "unspecified",
+  "private": true,
+  "workspaces": [
+    "packages\\KBJUU-core",
+    "packages\\KBJUU-core-test",
+    "packages\\KBJUU-app-shared",
+    "packages\\KBJUU-app-shared-test",
+    "packages\\KBJUU-app-webApp",
+    "packages\\KBJUU-app-webApp-test",
+    "packages_imported/skiko-js/0.144.6",
+    "packages_imported/Kotlin-DateTime-library-kotlinx-datetime/0.7.1",
+    "packages_imported/components-resources-js/1.11.1",
+    "packages_imported/kotlin-cssom-core/2026.7.7"
+  ],
+  "devDependencies": {},
+  "dependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {},
+  "bundledDependencies": [],
+  "resolutions": {}
+}

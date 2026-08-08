@@ -1,0 +1,10 @@
+{
+  "name": "KBJUU-core",
+  "version": "0.0.0-unspecified",
+  "main": "KBJUU-core.js",
+  "devDependencies": {},
+  "dependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {},
+  "bundledDependencies": []
+}
